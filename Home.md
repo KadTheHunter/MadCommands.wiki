@@ -1,0 +1,3 @@
+Welcome to the MadCommands wiki!
+
+Its currently a WIP so please check back soon....
