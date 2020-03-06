@@ -1,1 +1,1 @@
-©2019 TheNebulaEmpire™ NebulaGamesPE™
+©2020 XOXOHighRolePlayMCPE™ XOHR™ @KadTheHunter
